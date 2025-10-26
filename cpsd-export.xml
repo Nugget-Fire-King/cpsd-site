@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+  <title>CPSD</title>
+  <link>https://cpsd.fr</link>
+  <description>Cabinet Professionnel de Services et Développement</description>
+  <pubDate>Sun, 26 Oct 2025 01:07:19 +0000</pubDate>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://cpsd.fr</wp:base_site_url>
+  <wp:base_blog_url>https://cpsd.fr</wp:base_blog_url>
+
+  <!-- Auteur principal -->
+  <wp:author>
+    <wp:author_id>1</wp:author_id>
+    <wp:author_login><![CDATA[admin]]></wp:author_login>
+    <wp:author_email><![CDATA[contact@cpsd.fr]]></wp:author_email>
+    <wp:author_display_name><![CDATA[CPSD Admin]]></wp:author_display_name>
+    <wp:author_first_name><![CDATA[Admin]]></wp:author_first_name>
+    <wp:author_last_name><![CDATA[CPSD]]></wp:author_last_name>
+  </wp:author>
+
+  <!-- Pages -->
+  <item>
+    <title>Accueil</title>
+    <link>https://cpsd.fr/</link>
+    <pubDate>Sun, 26 Oct 2025 01:07:19 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://cpsd.fr/?page_id=1</guid>
+    <description></description>
+    <content:encoded><![CDATA[
+      <h1>CPSD</h1>
+      <h2>Cabinet Professionnel de Services et Développement</h2>
+      <p>Votre partenaire pour le conseil, les services professionnels et le développement de solutions innovantes.</p>
+      <a href="/services">Découvrir nos services</a>
+    ]]></content:encoded>
+    <wp:post_id>1</wp:post_id>
+    <wp:post_date>2025-10-26 01:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-10-26 01:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>accueil</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <wp:menu_order>1</wp:menu_order>
+  </item>
+
+  <item>
+    <title>À propos</title>
+    <link>https://cpsd.fr/a-propos</link>
+    <pubDate>Sun, 26 Oct 2025 01:07:19 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://cpsd.fr/?page_id=2</guid>
+    <description></description>
+    <content:encoded><![CDATA[
+      <h2>À propos de CPSD</h2>
+      <p>CPSD est un cabinet indépendant, spécialisé dans l’accompagnement des entreprises et des organisations pour leur développement et leur transformation digitale.</p>
+      <ul>
+        <li><strong>Valeurs :</strong> Éthique, Innovation, Proximité, Excellence.</li>
+        <li><strong>Vision :</strong> Devenir un acteur majeur du conseil et du développement professionnel.</li>
+      </ul>
+    ]]></content:encoded>
+    <wp:post_id>2</wp:post_id>
+    <wp:post_date>2025-10-26 01:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-10-26 01:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>a-propos</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <wp:menu_order>2</wp:menu_order>
+  </item>
+
+  <item>
+    <title>Services</title>
+    <link>https://cpsd.fr/services</link>
+    <pubDate>Sun, 26 Oct 2025 01:07:19 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://cpsd.fr/?page_id=3</guid>
+    <description></description>
+    <content:encoded><![CDATA[
+      <h2>Nos Services</h2>
+      <ul>
+        <li><h3>Conseil & Stratégie</h3><p>Plans d’action adaptés à vos besoins.</p></li>
+        <li><h3>Développement de solutions</h3><p>Création, intégration, optimisation de logiciels métiers.</p></li>
+        <li><h3>Formation</h3><p>Sessions sur mesure pour vos équipes.</p></li>
+        <li><h3>Audit & Accompagnement</h3><p>Analyse de vos processus et recommandations.</p></li>
+      </ul>
+    ]]></content:encoded>
+    <wp:post_id>3</wp:post_id>
+    <wp:post_date>2025-10-26 01:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-10-26 01:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>services</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <wp:menu_order>3</wp:menu_order>
+  </item>
+
+  <item>
+    <title>Équipe</title>
+    <link>https://cpsd.fr/equipe</link>
+    <pubDate>Sun, 26 Oct 2025 01:07:19 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://cpsd.fr/?page_id=4</guid>
+    <description></description>
+    <content:encoded><![CDATA[
+      <h2>Notre équipe</h2>
+      <div>
+        <h3>Nom Prénom</h3>
+        <p>Directeur général - Expert en stratégie et développement.</p>
+      </div>
+      <div>
+        <h3>Nom Prénom</h3>
+        <p>Chef de projet - Spécialiste transformation digitale.</p>
+      </div>
+      <!-- Ajoutez d’autres membres -->
+    ]]></content:encoded>
+    <wp:post_id>4</wp:post_id>
+    <wp:post_date>2025-10-26 01:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-10-26 01:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>equipe</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <wp:menu_order>4</wp:menu_order>
+  </item>
+
+  <item>
+    <title>Réalisations</title>
+    <link>https://cpsd.fr/realisations</link>
+    <pubDate>Sun, 26 Oct 2025 01:07:19 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://cpsd.fr/?page_id=5</guid>
+    <description></description>
+    <content:encoded><![CDATA[
+      <h2>Nos réalisations</h2>
+      <div>
+        <h3>Transformation digitale d'une PME</h3>
+        <p>Mise en place d’un ERP, formation, accompagnement au changement.</p>
+      </div>
+      <div>
+        <h3>Audit stratégique d’un groupe</h3>
+        <p>Analyse complète, recommandations, suivi.</p>
+      </div>
+      <!-- Ajoutez d’autres projets -->
+    ]]></content:encoded>
+    <wp:post_id>5</wp:post_id>
+    <wp:post_date>2025-10-26 01:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-10-26 01:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>realisations</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <wp:menu_order>5</wp:menu_order>
+  </item>
+
+  <item>
+    <title>Contact</title>
+    <link>https://cpsd.fr/contact</link>
+    <pubDate>Sun, 26 Oct 2025 01:07:19 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://cpsd.fr/?page_id=6</guid>
+    <description></description>
+    <content:encoded><![CDATA[
+      <h2>Contactez-nous</h2>
+      <form>
+        <input type="text" placeholder="Votre nom" required>
+        <input type="email" placeholder="Votre email" required>
+        <textarea placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+      <p>
+        <strong>Adresse :</strong> 12 rue d’Entreprise, 75000 Paris<br>
+        <strong>Téléphone :</strong> 01 23 45 67 89<br>
+        <strong>Email :</strong> contact@cpsd.fr
+      </p>
+    ]]></content:encoded>
+    <wp:post_id>6</wp:post_id>
+    <wp:post_date>2025-10-26 01:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-10-26 01:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>contact</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <wp:menu_order>6</wp:menu_order>
+  </item>
+
+  <!-- Articles de blog -->
+  <item>
+    <title>Comment réussir sa transformation digitale ?</title>
+    <link>https://cpsd.fr/blog/transformer-entreprise</link>
+    <pubDate>Sun, 12 Oct 2025 08:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://cpsd.fr/?p=101</guid>
+    <description></description>
+    <content:encoded><![CDATA[
+      <h3>Nos conseils pour une transition efficace.</h3>
+      <p>La transformation digitale est un enjeu majeur...</p>
+    ]]></content:encoded>
+    <wp:post_id>101</wp:post_id>
+    <wp:post_date>2025-10-12 08:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-10-12 08:00:00</wp:post_date_gmt>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>open</wp:ping_status>
+    <wp:post_name>transformer-entreprise</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <category domain="category" nicename="actualites"><![CDATA[Actualités]]></category>
+  </item>
+
+  <item>
+    <title>Tendances du secteur en 2025</title>
+    <link>https://cpsd.fr/blog/tendances-2025</link>
+    <pubDate>Sun, 5 Oct 2025 08:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <guid isPermaLink="false">https://cpsd.fr/?p=102</guid>
+    <description></description>
+    <content:encoded><![CDATA[
+      <h3>Analyse des innovations à suivre.</h3>
+      <p>Le secteur évolue rapidement...</p>
+    ]]></content:encoded>
+    <wp:post_id>102</wp:post_id>
+    <wp:post_date>2025-10-05 08:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-10-05 08:00:00</wp:post_date_gmt>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>open</wp:ping_status>
+    <wp:post_name>tendances-2025</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <category domain="category" nicename="actualites"><![CDATA[Actualités]]></category>
+  </item>
+
+  <!-- Menu de navigation -->
+  <wp:nav_menu>
+    <wp:term_id>10</wp:term_id>
+    <wp:term_taxonomy_id>10</wp:term_taxonomy_id>
+    <wp:term_slug>menu-principal</wp:term_slug>
+    <wp:term_name>Menu principal</wp:term_name>
+    <wp:description>Menu principal du site CPSD</wp:description>
+    <wp:parent>0</wp:parent>
+  </wp:nav_menu>
+</channel>
+</rss>
